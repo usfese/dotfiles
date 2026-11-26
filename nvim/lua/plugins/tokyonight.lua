@@ -35,6 +35,9 @@ return {
       ---@param colors ColorScheme
       on_highlights = function(highlights, colors)
         highlights.Cursor = { reverse = true }
+        if vim.env.KITTY_WINDOW_ID and not vim.g.neovide then
+          highlights.SnacksExplorerBackground = { bg = "#000001" }
+        end
       end,
 
       cache = false, -- 关闭缓存，避免 on_highlights 被旧缓存覆盖

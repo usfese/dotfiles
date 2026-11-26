@@ -236,9 +236,10 @@ window-rule {
 }
 
 
-// Neovim启动全屏
+// Neovim 和 Neovide 启动最大化
 window-rule {
     match title="^nvim$"
+    match app-id="^neovide$"
     open-maximized true
 }
 
