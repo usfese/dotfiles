@@ -2,6 +2,8 @@
 -- Default options that are always set: https://github.com/LazyVim/LazyVim/blob/main/lua/lazyvim/config/options.lua
 -- Add any additional options here
 
+vim.opt.relativenumber = false
+
 -- 设置编辑时制表符占用的空格数
 vim.opt.tabstop = 2
 -- 设置格式化时缩进占用的空格数
